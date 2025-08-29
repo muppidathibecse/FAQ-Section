@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ Accordion</title>
+  <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+  <h1>FAQ Sections</h1>
+
+  <div class="question">
+    <h2>How Are You?</h2>
+    <img src="./Arrow.png" id="img1" onclick="OpenAnswer('ans1', 'img1')">
+  </div>
+  <div class="answer1" id="ans1">
+    <p>I am Fine</p>
+  </div>
+<hr>
+  <div class="question">
+    <h2>What is your name?</h2>
+    <img src="./Arrow.png" id="img2" onclick="OpenAnswer('ans2', 'img2')">
+  </div>
+  <div class="answer2" id="ans2">
+    <p>My name is Muppidathi M</p>
+  </div>
+<hr>
+  <div class="question">
+    <h2>Where do you live?</h2>
+    <img src="./Arrow.png" id="img3" onclick="OpenAnswer('ans3', 'img3')">
+  </div>
+  <div class="answer3" id="ans3">
+    <p>I live in Bangalore</p>
+  </div>
+<hr>
+  <div class="question">
+    <h2>What do you do?</h2>
+    <img src="./Arrow.png" id="img4" onclick="OpenAnswer('ans4', 'img4')">
+  </div>
+  <div class="answer4" id="ans4">
+    <p>I Developing the FAQ Section</p>
+  </div>
+<hr>
+  <div class="question">
+    <h2>Do you like coding?</h2>
+    <img src="./Arrow.png" id="img5" onclick="OpenAnswer('ans5', 'img5')">
+  </div>
+  <div class="answer5" id="ans5">
+    <p>Yes, I love coding and Designing.</p>
+  </div>
+<hr>
+  <script>
+    function OpenAnswer(id, imgId) {
+      document.querySelectorAll('.answer1, .answer2, .answer3, .answer4, .answer5')
+              .forEach(el => el.classList.remove('open'));
+      document.querySelectorAll('.question img')
+              .forEach(img => img.classList.remove('rotate'));
+
+      document.getElementById(id).classList.toggle('open');
+      document.getElementById(imgId).classList.toggle('rotate');
+    }
+  </script>
+</body>
+</html>
